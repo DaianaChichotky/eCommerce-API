@@ -1,0 +1,187 @@
+[2026-03-26T22:23:38.729Z] GET / - Error: Not Found - Stack: Error: Not Found
+    at notFoundHandler (file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/notFoundHandler.ts:4:8)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:342:13)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:297:9
+    at param (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:600:14)
+    at param (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:610:14)
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:664:3)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at read (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\types\json.js:88:5)
+[2026-03-26T22:26:53.769Z] GET / - Error: Not Found - Stack: Error: Not Found
+    at notFoundHandler (file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/notFoundHandler.ts:4:8)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:342:13)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:297:9
+    at param (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:600:14)
+    at param (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:610:14)
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:664:3)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at read (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\types\json.js:88:5)
+[2026-03-26T22:33:47.206Z] GET / - Error: Not Found - Stack: Error: Not Found
+    at notFoundHandler (file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/notFoundHandler.ts:4:8)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:342:13)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:297:9
+    at param (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:600:14)
+    at param (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:610:14)
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:664:3)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at read (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\types\json.js:88:5)
+[2026-03-26T22:39:33.178Z] GET /categories - Error: Invalid namespace specified: Project eCommerce API.categories - Stack: MongoServerError: Invalid namespace specified: Project eCommerce API.categories
+    at Connection.sendCommand (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cmap\connection.js:320:27)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async Connection.command (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cmap\connection.js:344:26)
+    at async Server.command (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\sdam\server.js:208:29)
+    at async tryOperation (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\operations\execute_operation.js:216:32)
+    at async executeOperation (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\operations\execute_operation.js:80:16)
+    at async FindCursor._initialize (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cursor\abstract_cursor.js:620:27)
+    at async FindCursor.fetchBatch (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cursor\abstract_cursor.js:654:13)
+    at async FindCursor.next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cursor\abstract_cursor.js:326:17)
+[2026-03-26T22:40:24.283Z] POST /categories - Error: Request body is missing - Stack: Error: Request body is missing
+    at file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/validateBody.ts:10:23
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:295:15
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:582:12)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:186:3)
+[2026-03-26T22:42:02.016Z] POST /categories?name=Books - Error: Request body is missing - Stack: Error: Request body is missing
+    at file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/validateBody.ts:10:23
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:295:15
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:582:12)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:186:3)
+[2026-03-26T22:42:14.987Z] POST /categories?name=Books - Error: Request body is missing - Stack: Error: Request body is missing
+    at file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/validateBody.ts:10:23
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:295:15
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:582:12)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:186:3)
+[2026-03-26T22:44:09.215Z] POST /categories - Error: Request body is missing - Stack: Error: Request body is missing
+    at file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/validateBody.ts:10:23
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:295:15
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:582:12)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:186:3)
+[2026-03-26T22:49:46.537Z] GET / - Error: Not Found - Stack: Error: Not Found
+    at notFoundHandler (file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/notFoundHandler.ts:4:8)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:342:13)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:297:9
+    at param (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:600:14)
+    at param (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:610:14)
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:664:3)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at read (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\types\json.js:88:5)
+[2026-03-26T22:49:56.696Z] POST /categories - Error: Request body is missing - Stack: Error: Request body is missing
+    at file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/validateBody.ts:10:23
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:295:15
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:582:12)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:186:3)
+[2026-03-26T22:50:37.775Z] POST /categories - Error: Unexpected token '"', ""{\r\n    "... is not valid JSON - Stack: SyntaxError: Unexpected token '"', ""{\r\n    "... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\types\json.js:109:10)
+    at parse (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\types\json.js:66:15)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:508:28)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+[2026-03-26T22:51:10.712Z] POST /categories - Error: Unexpected token '"', ""{\r\n    "... is not valid JSON - Stack: SyntaxError: Unexpected token '"', ""{\r\n    "... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\types\json.js:109:10)
+    at parse (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\types\json.js:66:15)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:508:28)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+[2026-03-26T22:51:15.509Z] POST /categories - Error: Unexpected token '"', ""{\r\n    "... is not valid JSON - Stack: SyntaxError: Unexpected token '"', ""{\r\n    "... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\types\json.js:109:10)
+    at parse (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\types\json.js:66:15)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:508:28)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+[2026-03-26T22:51:25.772Z] POST /categories - Error: Invalid namespace specified: Project eCommerce API.categories - Stack: MongoServerError: Invalid namespace specified: Project eCommerce API.categories
+    at Connection.sendCommand (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cmap\connection.js:320:27)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async Connection.command (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cmap\connection.js:344:26)
+    at async Server.command (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\sdam\server.js:208:29)
+    at async tryOperation (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\operations\execute_operation.js:216:32)
+    at async executeOperation (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\operations\execute_operation.js:80:16)
+    at async FindCursor._initialize (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cursor\abstract_cursor.js:620:27)
+    at async FindCursor.fetchBatch (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cursor\abstract_cursor.js:654:13)
+    at async FindCursor.next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\mongodb\lib\cursor\abstract_cursor.js:326:17)
+[2026-03-26T22:52:09.203Z] POST /categories - Error: Request body is missing - Stack: Error: Request body is missing
+    at file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/validateBody.ts:10:23
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:295:15
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:582:12)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:186:3)
+[2026-03-26T22:53:22.187Z] POST /categories - Error: Request body is missing - Stack: Error: Request body is missing
+    at file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/validateBody.ts:10:23
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:295:15
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:582:12)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:186:3)
+[2026-03-26T22:54:36.962Z] POST /categories - Error: Request body is missing - Stack: Error: Request body is missing
+    at file:///C:/Users/Daiana/Desktop/WBS/project-eCommerceAPI/src/middleware/validateBody.ts:10:23
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:295:15
+    at processParams (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:582:12)
+    at next (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\Daiana\Desktop\WBS\project-eCommerceAPI\node_modules\router\index.js:186:3)
