@@ -4,28 +4,41 @@ import { join } from 'path';
 
 const errorHandler: ErrorRequestHandler = async (err, req, res, next) => {
   try {
-    // Create log directory if it doesn't exist
+    // Crear carpeta de logs si no existe
     const logDir = join(process.cwd(), 'log');
     await mkdir(logDir, { recursive: true });
-    // Generate filename based on current date (yyyy-mm-dd-error.log)
+
+    // Nombre del archivo basado en la fecha
     const now = new Date();
-    const dateString = now.toISOString().split('T')[0]; // Gets yyyy-mm-dd format
+    const dateString = now.toISOString().split('T')[0];
     const logFilePath = join(logDir, `${dateString}-error.log`);
-    // Create log entry with timestamp and error details
+
+    // Preparar la entrada del log
     const timestamp = now.toISOString();
-    const logEntry = `[${timestamp}] ${req.method} ${req.url} - Error: ${err.message} - Stack: ${err.stack}\n`;
-    // Append to log file (creates file if it doesn't exist)
+    const logEntry = `[${timestamp}] ${req.method} ${req.url} 
+Status: ${err.status || 500} 
+Message: ${err.message} 
+Stack: ${err.stack}\n\n`;
+
+    // Guardar en el archivo
     await appendFile(logFilePath, logEntry, 'utf8');
-  } catch (logError: unknown) {
-    if (process.env.NODE_ENV !== 'development') {
-      if (logError instanceof Error) {
-        console.error(`\x1b[31m${logError.stack}\x1b[0m`);
-      } else {
-        console.error(`\x1b[31m${logError}\x1b[0m`);
-      }
+
+    // 🔹 Mostrar en consola si estamos en desarrollo
+    if (process.env.NODE_ENV === 'development') {
+      console.error(`\x1b[31m${logEntry}\x1b[0m`);
     }
+  } catch (logError: unknown) {
+    console.error('Error writing log file:', logError);
   }
-  res.status(err.cause || 500).json({ message: err.message });
+
+  // 🔹 Enviar toda la info del error en la respuesta (para Swagger/Postman)
+  res.status(err.status || 500).json({
+    message: err.message,
+    stack: err.stack,
+    status: err.status || 500,
+    name: err.name,
+    ...(err.cause && { cause: err.cause }),
+  });
 };
 
 export default errorHandler;

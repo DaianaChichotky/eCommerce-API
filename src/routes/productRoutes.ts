@@ -6,7 +6,7 @@ import {
   updateProduct,
   deleteProduct,
 } from '#controllers';
-import { validateBody } from '#middleware';
+import { validateBody, cloudUploader, formMiddleware } from '#middleware';
 import { productSchema } from '#schemas';
 
 const productRoutes = Router();
@@ -14,12 +14,22 @@ const productRoutes = Router();
 productRoutes
   .route('/')
   .get(getProducts)
-  .post(validateBody(productSchema), createProduct);
+  .post(
+    formMiddleware,
+    cloudUploader,
+    validateBody(productSchema),
+    createProduct,
+  );
 
 productRoutes
   .route('/:id')
   .get(getProductById)
-  .put(validateBody(productSchema), updateProduct)
+  .put(
+    formMiddleware,
+    cloudUploader,
+    validateBody(productSchema),
+    updateProduct,
+  )
   .delete(deleteProduct);
 
 export default productRoutes;

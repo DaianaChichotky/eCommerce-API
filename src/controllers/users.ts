@@ -96,11 +96,14 @@ export const getUserById = async (req: Request, res: Response) => {
  *             required:
  *               - name
  *               - email
+ *               - password
  *             properties:
  *               name:
  *                 type: string
  *               email:
  *                 type: string
+ *               password:
+ *                  type: string
  *     responses:
  *       200:
  *         description: Updated user
@@ -108,11 +111,12 @@ export const getUserById = async (req: Request, res: Response) => {
  *         description: User not found
  */
 export const updateUser = async (req: Request, res: Response) => {
-  const { name, email } = req.body;
+  const { name, email, password } = req.body;
   const user = await User.findById(req.params.id);
   if (!user) return res.status(404).json({ error: 'User not found' });
   user.name = name;
   user.email = email;
+  user.password = password;
   await user.save();
   res.json(user);
 };

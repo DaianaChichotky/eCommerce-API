@@ -5,7 +5,7 @@ import type { Request, Response } from 'express';
  * @openapi
  * /products:
  *   get:
- *     summary: Get all products (optional filter by categoryId)
+ *     summary: Get all products
  *     tags: [Products]
  *     parameters:
  *       - name: categoryId
@@ -32,7 +32,7 @@ export const getProducts = async (req: Request, res: Response) => {
  *     requestBody:
  *       required: true
  *       content:
- *         application/json:
+ *         multipart/form-data:
  *           schema:
  *             type: object
  *             required:
@@ -40,17 +40,27 @@ export const getProducts = async (req: Request, res: Response) => {
  *               - description
  *               - price
  *               - categoryId
+ *               - image
  *             properties:
- *               name: { type: string }
- *               description: { type: string }
- *               price: { type: number }
- *               categoryId: { type: string }
+ *               name:
+ *                 type: string
+ *               description:
+ *                 type: string
+ *               price:
+ *                 type: number
+ *               categoryId:
+ *                 type: string
+ *               image:
+ *                 type: string
+ *                 format: binary
  *     responses:
  *       201:
  *         description: Created product
  */
+
 export const createProduct = async (req: Request, res: Response) => {
-  const { name, description, price, categoryId } = req.body;
+  console.log('Final req.body in controller:', req.body);
+  const { name, description, price, categoryId, image } = req.body;
   const category = await Category.findById(categoryId);
   if (!category)
     return res.status(400).json({ error: 'Category does not exist' });
@@ -59,6 +69,7 @@ export const createProduct = async (req: Request, res: Response) => {
     description,
     price,
     categoryId,
+    image,
   });
   res.status(201).json(product);
 };
@@ -94,35 +105,58 @@ export const getProductById = async (req: Request, res: Response) => {
  *       - name: id
  *         in: path
  *         required: true
- *         schema: { type: string }
+ *         schema:
+ *           type: string
  *     requestBody:
  *       required: true
  *       content:
- *         application/json:
+ *         multipart/form-data:
  *           schema:
  *             type: object
- *             required: [name, description, price, categoryId]
  *             properties:
- *               name: { type: string }
- *               description: { type: string }
- *               price: { type: number }
- *               categoryId: { type: string }
+ *               name:
+ *                 type: string
+ *               description:
+ *                 type: string
+ *               price:
+ *                 type: number
+ *               categoryId:
+ *                 type: string
+ *               image:
+ *                 type: string
+ *                 format: binary
  *     responses:
- *       200: { description: Updated product }
- *       404: { description: Product not found }
+ *       200:
+ *         description: Updated product
+ *       404:
+ *         description: Product not found
  */
+
 export const updateProduct = async (req: Request, res: Response) => {
   const { id } = req.params;
-  const { name, description, price, categoryId } = req.body;
+  const { name, description, price, categoryId, image } = req.body;
+
   const category = await Category.findById(categoryId);
   if (!category)
     return res.status(400).json({ error: 'Category does not exist' });
-  const product = await Product.findByIdAndUpdate(
-    id,
-    { name, description, price, categoryId },
-    { new: true },
-  );
+
+  const updateData: any = {
+    name,
+    description,
+    price,
+    categoryId,
+  };
+
+  if (image) {
+    updateData.image = image; // ✅ only update if new image uploaded
+  }
+
+  const product = await Product.findByIdAndUpdate(id, updateData, {
+    new: true,
+  });
+
   if (!product) return res.status(404).json({ error: 'Product not found' });
+
   res.json(product);
 };
 

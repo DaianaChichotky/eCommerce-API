@@ -7,6 +7,11 @@ import type { Request, Response } from 'express';
  *   get:
  *     summary: Get all categories
  *     tags: [Categories]
+ *     parameters:
+ *       - name: categoryId
+ *         in: query
+ *         schema:
+ *           type: string
  *     responses:
  *       200:
  *         description: List of categories

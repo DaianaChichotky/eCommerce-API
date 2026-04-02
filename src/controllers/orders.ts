@@ -43,20 +43,46 @@ export const getOrders = async (req: Request, res: Response) => {
  */
 export const createOrder = async (req: Request, res: Response) => {
   const { userId, products } = req.body;
-  const user = await User.findById(userId);
-  if (!user) return res.status(400).json({ error: 'User does not exist' });
 
-  let total = 0;
-  for (const item of products) {
-    const product = await Product.findById(item.productId);
-    if (!product)
-      return res
-        .status(400)
-        .json({ error: `Product not found: ${item.productId}` });
-    total += product.price * item.quantity;
+  // 1️⃣ Validar usuario
+  const user = await User.findById(userId);
+  if (!user) {
+    return res.status(400).json({ error: 'User does not exist' });
   }
 
-  const order = await Order.create({ userId, products, total });
+  let total = 0;
+  const enrichedProducts = [];
+
+  // 2️⃣ Recorrer productos y enriquecerlos
+  for (const item of products) {
+    const product = await Product.findById(item.productId);
+
+    if (!product) {
+      return res.status(400).json({
+        error: `Product not found: ${item.productId}`,
+      });
+    }
+
+    const productData = {
+      productId: product._id,
+      name: product.name,
+      description: product.description,
+      price: product.price,
+      quantity: item.quantity,
+    };
+
+    total += product.price * item.quantity;
+
+    enrichedProducts.push(productData);
+  }
+
+  // 3️⃣ Crear orden
+  const order = await Order.create({
+    userId,
+    products: enrichedProducts,
+    total,
+  });
+
   res.status(201).json(order);
 };
 
@@ -117,26 +143,53 @@ export const updateOrder = async (req: Request, res: Response) => {
   const { id } = req.params;
   const { userId, products } = req.body;
 
+  // 1️⃣ Validar usuario
   const user = await User.findById(userId);
-  if (!user) return res.status(400).json({ error: 'User does not exist' });
-
-  let total = 0;
-  for (const item of products) {
-    const product = await Product.findById(item.productId);
-    if (!product)
-      return res
-        .status(400)
-        .json({ error: `Product not found: ${item.productId}` });
-    total += product.price * item.quantity;
+  if (!user) {
+    return res.status(400).json({ error: 'User does not exist' });
   }
 
+  let total = 0;
+  const enrichedProducts = [];
+
+  // 2️⃣ Recalcular productos
+  for (const item of products) {
+    const product = await Product.findById(item.productId);
+
+    if (!product) {
+      return res.status(400).json({
+        error: `Product not found: ${item.productId}`,
+      });
+    }
+
+    const productData = {
+      productId: product._id,
+      name: product.name,
+      description: product.description,
+      price: product.price,
+      quantity: item.quantity,
+    };
+
+    total += product.price * item.quantity;
+
+    enrichedProducts.push(productData);
+  }
+
+  // 3️⃣ Actualizar orden
   const order = await Order.findByIdAndUpdate(
     id,
-    { userId, products, total },
+    {
+      userId,
+      products: enrichedProducts,
+      total,
+    },
     { new: true },
   );
 
-  if (!order) return res.status(404).json({ error: 'Order not found' });
+  if (!order) {
+    return res.status(404).json({ error: 'Order not found' });
+  }
+
   res.json(order);
 };
 

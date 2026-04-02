@@ -14,12 +14,15 @@ const productSchema = new Schema(
     price: {
       type: Number,
       required: [true, 'Price is required'],
-      select: false,
     },
     categoryId: {
       type: Types.ObjectId,
       ref: 'Category',
       required: true,
+    },
+    image: {
+      type: String,
+      required: [false],
     },
   },
   {
